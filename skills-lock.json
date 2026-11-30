@@ -1,12 +1,75 @@
 {
   "version": 2,
   "skills": {
+    "diagram-design": {
+      "source": "cathrynlavery/diagram-design",
+      "commit": "8beb652490d48059bbcabad76ef9c3b8e0d2f1d5",
+      "sourceType": "github",
+      "skillPath": "skills/diagram-design/SKILL.md",
+      "computedHash": "d48c9ab592486435222c760c347b99e6e27d89b103aaf6b2808b2dec2b57d466"
+    },
+    "graphify": {
+      "source": "Graphify-Labs/graphify",
+      "commit": "d249de367088771edfe9acbc9613583899cafc89",
+      "sourceType": "github",
+      "skillPath": "skills/graphify/SKILL.md",
+      "computedHash": "e502e7d18e2d38a541ff93d21f7d5803224c8223fdcde10a51abc76e86b265ff"
+    },
+    "hallmark": {
+      "source": "nutlope/hallmark",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "sourceType": "github",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572"
+    },
+    "humanizer": {
+      "source": "blader/humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "6da5d71e32eb66770b4c1ebe38b7e5c271bfca6290c9248aeb8449a84dbfe914"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "computedHash": "234be67eac266e5641ca94c04a1e13a8bc8d811ae6913db63a899cac5fc7fd41"
+    },
+    "last30days": {
+      "source": "mvanhorn/last30days-skill",
+      "commit": "28fc8d4f40f8a9b53278e562075b78fe333ee417",
+      "sourceType": "github",
+      "skillPath": "skills/last30days/SKILL.md",
+      "computedHash": "585568e6fa1cf30973353f1cba29b1cb724df84d351f7a123fb2369d514b9d05"
+    },
     "ponytail": {
       "source": "DietrichGebert/ponytail",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "sourceType": "github",
       "skillPath": "skills/ponytail/SKILL.md",
       "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b"
+    },
+    "reverse-engineer-anything": {
+      "source": "morluto/rea",
+      "commit": "4b19f283d349cfa32589122635a084e9d87067f4",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
+      "computedHash": "024c94d598b8d02906324adb7b3ab58653776fae910543217700707fd714e0e4"
+    },
+    "scrapling-official": {
+      "source": "D4Vinci/Scrapling",
+      "commit": "b5f017b881784cb430fca4f2c9d499ce9ac0d1ad",
+      "sourceType": "github",
+      "skillPath": "agent-skill/Scrapling-Skill/SKILL.md",
+      "computedHash": "3fcbb0d4919ec8d4666688bd22545cdf8f24ea74e510fa50bf44f0cbbd1a31c6"
+    },
+    "taste": {
+      "source": "senlindesign/taste-skill",
+      "commit": "6dce223f2f5665d3636ca9a44ec3a7aa1322a9b8",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "15a7b9f6502ebcc7ff8515cd4f919df373614b260e94dce64e3ab64a0a5b0cad"
     }
   }
 }
